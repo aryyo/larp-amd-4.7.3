@@ -1,0 +1,28 @@
+build          Series X 1.0.2.1 (b99f876b74d4a77f03af5f878223b27bd647b5c35a79d5decd9f716504239e93)
+mapped at      0x7ffba6880000 (preferred 0x140000000)
+title          7952987A, storage C:\Users\Kevin\Desktop\larp-amd-4.7.3\data\7952987A/storage (2048 MB)
+console        Xbox Series X
+title dll      xboxbvhbuilder.dll at 0x7ffca6ca0000
+title dll      amd_fidelityfx_loader_xbox.dll at 0x7ffcfb6b0000
+title dll      libhttpclient.gdk.dll at 0x7ffca6ba0000
+title dll      bink2scarlett.dll at 0x7ffcd79c0000
+bound          xboxbvhbuilder.dll: 9 hle, 48 host, 0 title, 0 missing
+bound          amd_fidelityfx_loader_xbox.dll: 4 hle, 18 host, 0 title, 0 missing
+bound          libhttpclient.gdk.dll: 27 hle, 171 host, 0 title, 0 missing
+bound          bink2scarlett.dll: 10 hle, 50 host, 0 title, 0 missing
+bound          game_scarlett_master.exe: 99 hle, 416 host, 72 title, 0 missing
+settings       C:\Users\Kevin\Desktop\larp-amd-4.7.3\data\7952987A\settings.ini: 11 of 106 options set: resolution=2560x1440, frame_rate=60, upscaler=fsr, upscaler_mode=quality, upscaler_sharpening=0.2, borderless=on, frame_generation=2x, frame_generator=xess, reflex=off, antilag2=on, texture_detail=full
+resolution     the title's output size this run: 2560x1440 from C:\Users\Kevin\Desktop\larp-amd-4.7.3\data\7952987A\settings.ini
+resolution     UI memory pool adjusted to 94 MiB for 2560x1440
+windows        Windows 11 26H2 (build 26300.10251)
+memory         RAM 31.2 GB (18.3 GB free); RAM plus page file 67.2 GB (45.9 GB free)
+gpu timeout    TdrLevel 3 (default), TdrDelay 2 (default) s, TdrDdiDelay 5 (default) s
+drive          the game on C:\: an SSD, 282 GB free
+drive          the cache on C:\: an SSD, 282 GB free
+shader cache   AMD's DxcCache: 82 files, 14.6 GB, newest written 35 h ago
+dlss           DLSS not there: no NGX core (_nvngx.dll, nvngx.dll)
+dlss           FSR: FidelityFX loader C:\Users\Kevin\Desktop\larp-amd-4.7.3\bin\fsr\amd_fidelityfx_loader_dx12.dll; upscaler versions 4.1.2, 3.1.6, 2.3.4; frame generation versions 3.1.6
+dlss           frame generation by DLSS not there: NGX is not ready (DLSS's line says why)
+dlss           frame generation by FSR available: at most 1 generated to each frame of the title (2x); versions 3.1.6
+dlss           frame generation off at the start; changed in the layer's menu, made at the first present it is on for
+settings       the title's first settings apply: ours put in: resolution 2560x1440 (the title's 3840x2160), frame_rate 60 (the title's 30), taa 0 (the title's 2)

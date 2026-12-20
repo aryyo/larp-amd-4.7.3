@@ -1,0 +1,6 @@
+﻿graphics: AMD Radeon(TM) Graphics (driver 32.0.21045.5002); AMD Radeon RX 7900 XTX (driver 32.0.31041.1004)
+cpu:      AMD Ryzen 7 7800X3D 8-Core Processor           
+ram:      31.2 GB, commit limit (RAM + page file) 67.2 GB
+windows:  Microsoft Windows 11 Home 10.0.26300 (build 26300)
+console:  Xbox Series X
+options:  amd_leave_out=default antilag2=menu audio_gain=default audio_reverb=on bindings_only=off byte_views=default compile_threads=max cpu_cores=fast darner_mouse=default defer_discards=off fg_car_fix=on fg_edge_fix=off fg_hudless=on fg_proxy=off fg_record=off frame_rate=default fsr_fg_version=default game_taa=auto gpu_debug=on heap_first_lane=default heap_nonuniform=default join_wake=off leave_out=none mesh_counts=default no_live_quads=default pipeline_hold=all pipeline_wait=full prompts=xbox record_priority=on shader_replace=on stream_budget=default wave_lanes=default xess_fg=off
